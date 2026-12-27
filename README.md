@@ -1,4 +1,9 @@
 # 
+
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
 # COMPASS — Intelligent Learning Recommendation Engine
 
 Day 11 of the 60-Day End-of-Year Project Marathon.
